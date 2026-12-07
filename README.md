@@ -15,6 +15,7 @@ This private archive keeps the original code and screenshots of each site with t
 | [PetVerse](petverse/) | https://petversebd.com | Live | 2026-11-23 | 2026-12-04 | <img src="petverse/screenshots/pc.jpg" width="220"> |
 | [Jovial Therapy by Essha](jovial-therapy/) | https://jovialtherapy.com | Live | 2026-11-28 | 1.9.4 | <img src="jovial-therapy/screenshots/pc.jpg" width="220"> |
 | [Breeze Restaurant & Cafe](breeze/) | https://breezeaftabnagar.com | Live | 2026-12-04 | 1.0.18 | <img src="breeze/screenshots/pc.jpg" width="220"> |
+| [MITHU VHAI](mithu-vhai/) | https://www.mithuvhai.com | Live | 2026-12-05 | 5.1 | <img src="mithu-vhai/screenshots/pc.jpg" width="220"> |
 | [WesternBD](westernbd/) | https://westernbd.com | Built | 2026-12-04 | 2.0 | <img src="westernbd/screenshots/pc.jpg" width="220"> |
 | [Christmas Gallery](christmas-gallery/) | https://abid2929.github.io/Christmas-Gallery/ | Demo (GitHub Pages) | 2026-11-24 | PHP (2026-12-04) | <img src="christmas-gallery/screenshots/pc.jpg" width="220"> |
 | [Elite Smart Hub](elite-smart-hub/) | https://abid2929.github.io/ELITE-SMART-HUB/ | Demo (GitHub Pages) | 2026-11-25 | 2026-12-04 | <img src="elite-smart-hub/screenshots/pc.jpg" width="220"> |
