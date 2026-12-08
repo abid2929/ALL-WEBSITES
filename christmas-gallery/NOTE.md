@@ -7,18 +7,20 @@
 | Website | https://abid2929.github.io/Christmas-Gallery/ |
 | Status | Demo (GitHub Pages) |
 | Work started | 2026-11-24 |
-| Version saved here | PHP (2026-12-04) |
+| Version saved here | 2026-12-06 |
 | What it is | Christmas decoration shop + admin |
-| Saved to this archive | 2026-12-05 |
+| Saved to this archive | 2026-12-08 (first copy 2026-12-05) |
 
 ## Files
-- `christmas-gallery-PHP.zip` : the full website code (upload to cPanel `public_html` and extract)
+- `christmas-gallery-2026-12-06.zip` : the full website code (upload to cPanel `public_html` and extract)
 - `screenshots/pc.jpg` and `screenshots/phone.jpg` : how the site looked on this date
 
 ## Proof of authorship
+Older versions are kept in this repository's git history (History button on GitHub).
+
 This website was designed and developed by **Abid Islam**. The git history of this repository records the date each version was saved, and the SHA-256 fingerprints below prove the files have not changed since.
 
-- `christmas-gallery-PHP.zip` SHA-256: `d98a675881aacd1d1070e07a80f1fcf61209f3523a0f28ea414beb9bb479e2db`
+- `christmas-gallery-2026-12-06.zip` SHA-256: `29fd0da2709f6183059770e45247dc661f7f6d643f934ee3eb75a1ca215f8a90`
 
 Passwords, customer data and private documents were removed from this copy on purpose. A fresh install asks for a new admin password.
 
