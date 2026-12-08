@@ -22,6 +22,7 @@ This private archive keeps the original code and screenshots of each site with t
 | [Rana Shop](rana-shop/) | not online yet | Built | 2026-11-15 | 2026-12-04 | <img src="rana-shop/screenshots/pc.jpg" width="220"> |
 | [Boostnix Social](social/) | https://social.boostnixmedia.com | Built | 2026-11-26 | 1.0.2 | <img src="social/screenshots/pc.jpg" width="220"> |
 | [Mithu Vhai (Jutar Aroth)](mithu-vhai/) | https://www.mithuvhai.com | Live | 2026-12-05 | 5.3 | <img src="mithu-vhai/screenshots/pc.jpg" width="220"> |
+| [DaazBD](daazbd/) | https://abid2929.github.io/DAAZBD/ | Built | 2026-12-08 | 1.0 | <img src="daazbd/screenshots/pc.jpg" width="220"> |
 | [Boostnix AI Reply](ai-auto-reply/) (how it works only, no code) | https://ai.boostnixmedia.com | Live | 2026-12-07 | 1.0.1 | <img src="ai-auto-reply/screenshots/all-businesses.jpg" width="220"> |
 
 ## How this archive works
